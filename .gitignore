@@ -1,0 +1,12 @@
+*.mp4
+*.wav
+gate_report.json
+examples/demo_short/approval.md
+__pycache__/
+.DS_Store
+.env
+token*.json
+client_secret*.json
+.claude/
+build/
+*.aiff
