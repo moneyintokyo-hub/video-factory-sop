@@ -1,0 +1,41 @@
+{
+ "title_max": 100,
+ "desc_top_must_contain": [
+  "youtu.be/",
+  "example.com"
+ ],
+ "ban_table": "templates/禁用語句表.md",
+ "line_max_chars": 25,
+ "outro_signature": "我們下支影片見",
+ "lufs": [
+  -17.5,
+  -14.5
+ ],
+ "long": {
+  "size": [
+   1920,
+   1080
+  ],
+  "min_sec": 120,
+  "max_sec": 1500
+ },
+ "short": {
+  "size": [
+   1080,
+   1920
+  ],
+  "min_sec": 15,
+  "max_sec": 180
+ },
+ "voice_check": "optional",
+ "video": {
+  "brand": "你的頻道名",
+  "bg": "#0d0f14",
+  "fg": "#ffffff",
+  "accent": "#e8b84a",
+  "font": "",
+  "voice": "",
+  "tts_cmd": "",
+  "gap_sec": 0.3
+ }
+}
